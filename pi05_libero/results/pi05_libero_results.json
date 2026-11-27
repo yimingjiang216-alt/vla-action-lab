@@ -1,0 +1,32 @@
+{
+  "model": "bigbangoslab/pi05_libero_openpiconfig_on_lerobot_chunk30",
+  "protocol": "init_state+10wait",
+  "max_steps": 280,
+  "results": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "success": true,
+      "steps": 85,
+      "seconds": 35.1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 0,
+      "task": "pick up the alphabet soup and place it in the basket",
+      "success": true,
+      "steps": 148,
+      "seconds": 33.1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task": "open the middle drawer of the cabinet",
+      "success": true,
+      "steps": 134,
+      "seconds": 39.2
+    }
+  ],
+  "success_rate": 1.0
+}
